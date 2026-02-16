@@ -117,14 +117,14 @@ yarn bs
         default is `'input here'`
 
 -   max **Number**  
-    how much lines be shown at most
+    how many lines be shown at most
     定义最多可以出现几行
 
 -   showAll **Boolean**  
-    whether all lines always be be shown or not **work only if has prop: max**
+    whether all lines always be shown or not **work only if has prop: max**
     是否总是显示所有行 **仅在有prop: max时有效**
 
--   onChange **Funtion**  
+-   onChange **Function**  
     callback when spelling sql, get an Object attr includes `condition`, `spelling` and `inputs`
     每当拼写出sql语句时的回调，接收一个对象包含`condition`, `spelling` and `inputs`
     - condition **String**  
@@ -137,7 +137,7 @@ yarn bs
         every line Object item Array
         每一行的对象数组
 
--   onLoad **Funtion**  
+-   onLoad **Function**  
     callback when component did mount, get two attr `condition`, `spelling`
     组件mount后的回调，接收两个参数包含`condition`, `spelling`
     - condition **String**  
@@ -147,6 +147,6 @@ yarn bs
         spelling text
         拼写出的文字
 
--   bindClearAll **Funtion**  
+-   bindClearAll **Function**  
     get the clearAll function to bind your clear function, like `bindClearAll={(clear) => (this.clearAll = clear)}` and use `this.clearAll()` to clear
     获取clearAll方法，可以绑定到你自己的方法上，如`bindClearAll={(clear) => (this.clearAll = clear)}`绑定到你的this.clearAll方法上做清空操作
